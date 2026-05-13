@@ -1,0 +1,15 @@
+{
+    "name": "Nodejs",
+    "version": "2.9.0",
+    "description": "sample Node js",
+    "main": "index.js",
+    "types": "index.d.ts",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "nodemon index.js"
+    },
+    "dependencies": {
+        "express": "^4.22.1",
+        "nodemon": "^2.0.22"
+    }
+}
